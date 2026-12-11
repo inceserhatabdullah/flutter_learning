@@ -128,7 +128,7 @@ class _AppsState extends State<Apps> {
 
               GestureDetector(
                 onTap: () {
-                  print('image selected');
+                  debugPrint('image selected');
                 },
                 child: Image.asset('assets/images/bg.png'),
               ),
